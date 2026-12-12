@@ -109,6 +109,10 @@ figcaption{padding:12px 8px 0;display:flex;flex-direction:column;gap:2px}
 .jobs{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .job{border:1px solid var(--line);border-radius:20px;padding:18px 20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .job b{font-weight:600}
+.job.now{grid-column:1/-1;background:var(--acc);color:var(--accInk);border-color:transparent}
+.job.now .mono{color:inherit;opacity:.9;display:inline-flex;align-items:center;gap:8px}
+.live{width:8px;height:8px;border-radius:50%;background:currentColor;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
 .svcs{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
 .svc{padding:22px 22px 26px 0;display:flex;flex-direction:column;gap:8px}
 .svc h3{margin:0;font-size:21px;font-weight:600;letter-spacing:-.01em}
@@ -242,8 +246,9 @@ body.static .stats,body.static .tools,body.static .svcs,body.static .jobs{grid-t
 <div class="stat hot"><b>3</b><span class="mono">Developers led</span></div>
 </div>
 <div class="jobs">
-<div class="job"><b>WordPress Consultant · Surya Digital Solutions</b><span class="mono">2026</span></div>
-<div class="job"><b>WordPress Developer · Digitalgyb Technologies</b><span class="mono">2023 – 2026</span></div>
+<div class="job now"><b>Freelance WordPress &amp; WooCommerce Developer</b><span class="mono"><i class="live"></i>Jul 2026 – Now</span></div>
+<div class="job"><b>WordPress Consultant · Surya Digital Solutions</b><span class="mono">Feb – Jun 2026</span></div>
+<div class="job"><b>WordPress Developer · Digitalgyb Technologies</b><span class="mono">Sep 2023 – Jan 2026</span></div>
 </div>
 </section>
 
